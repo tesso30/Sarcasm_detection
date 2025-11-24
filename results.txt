@@ -1,0 +1,108 @@
+TEXT: Yeah, right.
+LABEL: Non-Sarcastic
+CONF: 51.83%
+---
+TEXT: Thanks a lot.
+LABEL: Non-Sarcastic
+CONF: 98.60%
+---
+TEXT: Good job.
+LABEL: Non-Sarcastic
+CONF: 93.96%
+---
+TEXT: This is just great.
+LABEL: Non-Sarcastic
+CONF: 93.51%
+---
+TEXT: Oh, brilliant.
+LABEL: Non-Sarcastic
+CONF: 97.18%
+---
+TEXT: Nice work, genius.
+LABEL: Sarcastic
+CONF: 67.79%
+---
+TEXT: I am so happy right now.
+LABEL: Non-Sarcastic
+CONF: 99.98%
+---
+TEXT: What a surprise.
+LABEL: Sarcastic
+CONF: 98.83%
+---
+TEXT: Fascinating.
+LABEL: Sarcastic
+CONF: 90.44%
+---
+TEXT: Please continue.
+LABEL: Non-Sarcastic
+CONF: 94.67%
+---
+TEXT: I'm shocked.
+LABEL: Sarcastic
+CONF: 98.61%
+---
+TEXT: Oh, really?
+LABEL: Sarcastic
+CONF: 54.97%
+---
+TEXT: You don't say.
+LABEL: Non-Sarcastic
+CONF: 85.85%
+---
+TEXT: Tell me something I don't know.
+LABEL: Non-Sarcastic
+CONF: 95.66%
+---
+TEXT: Wow, that is so interesting.
+LABEL: Sarcastic
+CONF: 96.06%
+---
+TEXT: I could listen to you all day.
+LABEL: Non-Sarcastic
+CONF: 91.57%
+---
+TEXT: You are the best.
+LABEL: Non-Sarcastic
+CONF: 89.59%
+---
+TEXT: I love waiting.
+LABEL: Non-Sarcastic
+CONF: 97.21%
+---
+TEXT: Traffic is my favorite.
+LABEL: Non-Sarcastic
+CONF: 94.72%
+---
+TEXT: Mondays are the best.
+LABEL: Non-Sarcastic
+CONF: 98.71%
+---
+TEXT: I love exams.
+LABEL: Sarcastic
+CONF: 58.00%
+---
+TEXT: I enjoy pain.
+LABEL: Non-Sarcastic
+CONF: 94.94%
+---
+TEXT: This is the best day ever.
+LABEL: Non-Sarcastic
+CONF: 99.90%
+---
+TEXT: I am having the time of my life.
+LABEL: Non-Sarcastic
+CONF: 93.66%
+---
+TEXT: Could you be any slower?
+LABEL: Non-Sarcastic
+CONF: 92.60%
+---
+TEXT: Nice parking.
+LABEL: Sarcastic
+CONF: 57.17%
+---
+TEXT: Smooth move.
+LABEL: Non-Sarcastic
+CONF: 89.20%
+---

@@ -1,0 +1,19 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.30.0
+fastapi>=0.100.0
+uvicorn>=0.23.0
+pydantic>=2.0.0
+python-multipart>=0.0.6
+
+# Optional but recommended
+numpy>=1.24.0
+pandas>=2.0.0
+
+# For GPU support (optional, comment out if CPU only)
+# torch-cuda>=2.0.0
+
+# Development dependencies (optional)
+# pytest>=7.4.0
+# black>=23.7.0
+# flake8>=6.1.0

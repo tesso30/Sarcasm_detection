@@ -1,0 +1,39 @@
+{
+  "model_name": "XLM-RoBERTa",
+  "model_type": "transformer",
+  "architecture": "xlm-roberta-base",
+  "parameters": 278045186,
+  "languages": [
+    "English",
+    "Hindi"
+  ],
+  "performance": {
+    "test_f1": 0.8173,
+    "test_accuracy": 0.8393,
+    "test_precision": 0.8129,
+    "test_recall": 0.8217,
+    "test_auc": 0.9361
+  },
+  "training": {
+    "epochs": 3,
+    "batch_size": 32,
+    "learning_rate": 2e-05,
+    "max_length": 128
+  },
+  "dataset": {
+    "total_samples": 32313,
+    "train_samples": 22619,
+    "val_samples": 4847,
+    "test_samples": 4847,
+    "languages": [
+      "English",
+      "Hindi"
+    ]
+  },
+  "deployment": {
+    "device": "cuda",
+    "max_sequence_length": 128,
+    "input_format": "text string",
+    "output_format": "binary classification (0/1)"
+  }
+}
